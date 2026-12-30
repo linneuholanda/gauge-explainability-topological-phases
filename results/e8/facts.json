@@ -1,0 +1,20 @@
+{
+ "gapped": 6380,
+ "W_counts": {
+  "-1": 1300,
+  "0": 1890,
+  "1": 1890,
+  "2": 1300
+ },
+ "pool": 5366,
+ "test": 1014,
+ "prior_majority": 0.2962382445141066,
+ "discrete_winding_L50_equals_W": 0.9658307210031348,
+ "bayes_ceiling_per_eigenvector": 0.5498354593111441,
+ "line_majority_fraction_mean_k_not_0_pi": 0.5604020099276873,
+ "line_majority_fraction_q25_q75": [
+  0.5020053475935828,
+  0.601734489659773
+ ],
+ "n_lines": 9600
+}

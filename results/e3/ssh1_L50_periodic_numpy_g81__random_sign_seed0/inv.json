@@ -1,0 +1,34 @@
+{
+  "exact_rule_eig_all": 0.9808,
+  "exact_rule_eig_k_not_0_pi": 1.0,
+  "INV": {
+    "rounds": 100,
+    "mean": {
+      "eig_val": 0.9772,
+      "eig_test": 0.6805,
+      "ham_val": 1.0,
+      "ham_test": 0.8173
+    },
+    "std": {
+      "eig_val": 0.0021,
+      "eig_test": 0.0147,
+      "ham_val": 0.0,
+      "ham_test": 0.0553
+    }
+  },
+  "PQ": {
+    "rounds": 100,
+    "mean": {
+      "eig_val": 0.9776,
+      "eig_test": 0.6826,
+      "ham_val": 1.0,
+      "ham_test": 0.8178
+    },
+    "std": {
+      "eig_val": 0.0016,
+      "eig_test": 0.0145,
+      "ham_val": 0.0,
+      "ham_test": 0.055
+    }
+  }
+}

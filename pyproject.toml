@@ -1,0 +1,36 @@
+[project]
+name = "sshgauge"
+version = "0.1.0"
+description = "Code for: What machine learning learns about topological phases: gauge structure and principles of explainability"
+requires-python = ">=3.12"
+# Pinned on purpose: default eigenvectors (and therefore the entropy signatures)
+# depend on the numpy/scipy/LAPACK build. Change only deliberately.
+dependencies = [
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "scikit-learn==1.9.1",
+    "matplotlib==3.9.2",
+    "shap==0.54.1",
+    "torch==2.15.0",  # CPU build (index below); E12b nets, single-threaded
+    "ripser==0.7.1",  # E14 persistent homology
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sshgauge"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

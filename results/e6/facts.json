@@ -1,0 +1,21 @@
+{
+ "gapped": 6400,
+ "pool": 5392,
+ "test": 1008,
+ "rays_pool": 1614,
+ "nondegenerate_eigenvectors": 619648,
+ "max_reversal_residual_nondegenerate": 1.8468782059244404e-11,
+ "parity_plus_fraction": 0.5,
+ "hamiltonians_with_degenerate_block": 2336,
+ "degenerate_block_sizes": {
+  "50": 160,
+  "2": 2256,
+  "49": 160
+ },
+ "degenerate_hamiltonians_by_label": {
+  "W=0": 80,
+  "W=1": 2256
+ },
+ "degenerate_block_weight_on_edge_cells_0_2_and_47_49_median": 0.9962931331266839,
+ "eigenvectors_in_degenerate_blocks_fraction": 0.0318
+}

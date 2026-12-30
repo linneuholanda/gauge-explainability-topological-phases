@@ -1,0 +1,294 @@
+{
+ "rounds": {
+  "dis1_P": 5,
+  "dis1_H": 5,
+  "dis2_P": 5,
+  "dis2_H": 5
+ },
+ "R1": {
+  "max_cell_share": {
+   "dis1/P/impurity/tree": 0.12628655774992553,
+   "dis1/P/impurity/forest": 0.04069946491243243,
+   "dis1/P/permutation/tree": 0.12154909353423357,
+   "dis1/P/permutation/forest": 0.0530778634066324,
+   "dis1/P/shap_path/tree": 0.12570576887410406,
+   "dis1/P/shap_path/forest": 0.03923534037853374,
+   "dis1/P/shap_int/tree": 0.12733645357718038,
+   "dis1/P/shap_int/forest": 0.039375749971833914,
+   "dis1/P/rule": 0.020150784317658366,
+   "dis1/H/impurity/tree": 0.058506697695592025,
+   "dis1/H/impurity/forest": 0.03312038723034234,
+   "dis1/H/permutation/tree": 0.06520206982423157,
+   "dis1/H/permutation/forest": 0.037486088696630684,
+   "dis1/H/shap_path/tree": 0.06293295087434951,
+   "dis1/H/shap_path/forest": 0.03160377331193271,
+   "dis1/H/shap_int/tree": 0.06403497063212846,
+   "dis1/H/shap_int/forest": 0.031189383483722494,
+   "dis1/H/rule": 0.020548908106305854,
+   "dis2/P/impurity/tree": 0.11638799188950175,
+   "dis2/P/impurity/forest": 0.03378685420065871,
+   "dis2/P/permutation/tree": 0.11537466203167249,
+   "dis2/P/permutation/forest": 0.045191110599750346,
+   "dis2/P/shap_path/tree": 0.09018154911452117,
+   "dis2/P/shap_path/forest": 0.03358100043468229,
+   "dis2/P/shap_int/tree": 0.10554724346662045,
+   "dis2/P/shap_int/forest": 0.03287203404035622,
+   "dis2/P/rule": 0.020243540573267823,
+   "dis2/H/impurity/tree": 0.06102778970296017,
+   "dis2/H/impurity/forest": 0.02534799243245616,
+   "dis2/H/permutation/tree": 0.08827838855643447,
+   "dis2/H/permutation/forest": 0.03489780107685948,
+   "dis2/H/shap_path/tree": 0.059519460896690496,
+   "dis2/H/shap_path/forest": 0.02918660249589078,
+   "dis2/H/shap_int/tree": 0.051014232112513935,
+   "dis2/H/shap_int/forest": 0.029624561629147346,
+   "dis2/H/rule": 0.02051488785790631
+  },
+  "holds": false,
+  "falsifier_any_above_0.10": true
+ },
+ "R2": {
+  "values": {
+   "dis1": {
+    "tree_max_cell_share": [
+     0.1625399492762741,
+     0.19392186823824714,
+     0.17932710583887712,
+     0.24101069011946968,
+     0.15247778605808718
+    ],
+    "tree_top_cell": [
+     39,
+     12,
+     41,
+     16,
+     37
+    ],
+    "forest_max_cell_share": [
+     0.03768002635607581,
+     0.07090471553845716,
+     0.046166068555389315,
+     0.04183868225073959,
+     0.04883390707034607
+    ],
+    "leaves": [
+     28,
+     26,
+     23,
+     24,
+     23
+    ]
+   },
+   "dis2": {
+    "tree_max_cell_share": [
+     0.11868218328254584,
+     0.12417291045672746,
+     0.11267810220254441,
+     0.1178597002122646,
+     0.12450910723837713
+    ],
+    "tree_top_cell": [
+     35,
+     36,
+     17,
+     17,
+     40
+    ],
+    "forest_max_cell_share": [
+     0.04092222460736544,
+     0.03707072834800408,
+     0.03519149654727645,
+     0.03811677593436486,
+     0.04285505349764466
+    ],
+    "leaves": [
+     34,
+     36,
+     36,
+     33,
+     40
+    ]
+   }
+  },
+  "holds": false
+ },
+ "R3": {
+  "values": {
+   "dis1/impurity/tree": {
+    "fraction_r01": 0.8834002462015969,
+    "rounds_without_mass": 0
+   },
+   "dis1/impurity/forest": {
+    "fraction_r01": 0.772234108772378,
+    "rounds_without_mass": 0
+   },
+   "dis1/permutation/tree": {
+    "fraction_r01": 0.8730097019451151,
+    "rounds_without_mass": 0
+   },
+   "dis1/permutation/forest": {
+    "fraction_r01": 0.5222936338025154,
+    "rounds_without_mass": 0
+   },
+   "dis1/shap_path/tree": {
+    "fraction_r01": 0.8903972039543111,
+    "rounds_without_mass": 0
+   },
+   "dis1/shap_path/forest": {
+    "fraction_r01": 0.7773598134367867,
+    "rounds_without_mass": 0
+   },
+   "dis1/shap_int/tree": {
+    "fraction_r01": 0.8527223966365775,
+    "rounds_without_mass": 0
+   },
+   "dis1/shap_int/forest": {
+    "fraction_r01": 0.7521629437538462,
+    "rounds_without_mass": 0
+   },
+   "dis1/rule": {
+    "fraction_r01": 1.0
+   },
+   "dis2/impurity/tree": {
+    "fraction_r01": 0.7142000998187056,
+    "rounds_without_mass": 0
+   },
+   "dis2/impurity/forest": {
+    "fraction_r01": 0.566349471296311,
+    "rounds_without_mass": 0
+   },
+   "dis2/permutation/tree": {
+    "fraction_r01": 0.8037939681239001,
+    "rounds_without_mass": 0
+   },
+   "dis2/permutation/forest": {
+    "fraction_r01": 0.39365940116837855,
+    "rounds_without_mass": 0
+   },
+   "dis2/shap_path/tree": {
+    "fraction_r01": 0.7687435851474939,
+    "rounds_without_mass": 0
+   },
+   "dis2/shap_path/forest": {
+    "fraction_r01": 0.5855414619412855,
+    "rounds_without_mass": 0
+   },
+   "dis2/shap_int/tree": {
+    "fraction_r01": 0.7557320349221125,
+    "rounds_without_mass": 0
+   },
+   "dis2/shap_int/forest": {
+    "fraction_r01": 0.5547775566765516,
+    "rounds_without_mass": 0
+   },
+   "dis2/rule": {
+    "fraction_r01": 1.0
+   }
+  },
+  "holds": false
+ },
+ "R4": {
+  "t2_share": {
+   "dis1/impurity/tree": 0.5305593001974732,
+   "dis1/impurity/forest": 0.5133980441782406,
+   "dis1/permutation/tree": 0.48855154714556065,
+   "dis1/permutation/forest": 0.449541506429122,
+   "dis1/shap_path/tree": 0.5227007787459234,
+   "dis1/shap_path/forest": 0.5042825806919028,
+   "dis1/shap_int/tree": 0.5112599786093348,
+   "dis1/shap_int/forest": 0.49596933768317164,
+   "dis1/rule": 0.5040662439319608,
+   "dis2/impurity/tree": 0.5816217775389847,
+   "dis2/impurity/forest": 0.5595382185500181,
+   "dis2/permutation/tree": 0.551400030877263,
+   "dis2/permutation/forest": 0.5008219542897219,
+   "dis2/shap_path/tree": 0.5795849446309305,
+   "dis2/shap_path/forest": 0.5603416206572766,
+   "dis2/shap_int/tree": 0.5617628901589085,
+   "dis2/shap_int/forest": 0.5474379242220198,
+   "dis2/rule": 0.505173791959729
+  },
+  "holds": true
+ },
+ "R5": {
+  "values": {
+   "dis1/H/tree/impurity-permutation": 0.8708216047629995,
+   "dis1/H/tree/impurity-shap_path": 0.9707802703619034,
+   "dis1/H/tree/impurity-shap_int": 0.9249995357217357,
+   "dis1/H/tree/permutation-shap_path": 0.9402068241323775,
+   "dis1/H/tree/permutation-shap_int": 0.9681667536042952,
+   "dis1/H/tree/shap_path-shap_int": 0.9591623456916983,
+   "dis1/P/tree/impurity-permutation": 0.9993848214092842,
+   "dis1/P/tree/impurity-shap_path": 0.9996327319345556,
+   "dis1/P/tree/impurity-shap_int": 0.9982179511796683,
+   "dis1/P/tree/permutation-shap_path": 0.9998502908964811,
+   "dis1/P/tree/permutation-shap_int": 0.9996071077197174,
+   "dis1/P/tree/shap_path-shap_int": 0.9991630378942968,
+   "dis1/P/forest/impurity-permutation": 0.9883488245853196,
+   "dis1/P/forest/impurity-shap_path": 0.999886988941548,
+   "dis1/P/forest/impurity-shap_int": 0.9996621655015075,
+   "dis1/P/forest/permutation-shap_path": 0.9885066222110557,
+   "dis1/P/forest/permutation-shap_int": 0.9895136068253475,
+   "dis1/P/forest/shap_path-shap_int": 0.9998439536300182,
+   "dis2/H/tree/impurity-permutation": 0.8425627272455416,
+   "dis2/H/tree/impurity-shap_path": 0.9706916189502313,
+   "dis2/H/tree/impurity-shap_int": 0.9213765185559889,
+   "dis2/H/tree/permutation-shap_path": 0.8539442378084102,
+   "dis2/H/tree/permutation-shap_int": 0.9009670357769708,
+   "dis2/H/tree/shap_path-shap_int": 0.9686673320162347,
+   "dis2/P/tree/impurity-permutation": 0.9989659141939224,
+   "dis2/P/tree/impurity-shap_path": 0.9995585901815868,
+   "dis2/P/tree/impurity-shap_int": 0.9994560617087541,
+   "dis2/P/tree/permutation-shap_path": 0.9995662532029521,
+   "dis2/P/tree/permutation-shap_int": 0.999530616494444,
+   "dis2/P/tree/shap_path-shap_int": 0.9998389887962332,
+   "dis2/P/forest/impurity-permutation": 0.9822802730564943,
+   "dis2/P/forest/impurity-shap_path": 0.9995160612644841,
+   "dis2/P/forest/impurity-shap_int": 0.9993073448408597,
+   "dis2/P/forest/permutation-shap_path": 0.9816897417734511,
+   "dis2/P/forest/permutation-shap_int": 0.9846122049298305,
+   "dis2/P/forest/shap_path-shap_int": 0.9996948806609837
+  },
+  "holds": true,
+  "falsifier_H_disagree": false
+ },
+ "report_1nn_permutation_max_cell_share": {
+  "dis1/P": 0.084215991675099,
+  "dis1/H": 0.02748707001191921,
+  "dis2/P": 0.029665474260276454,
+  "dis2/H": 0.035587923393237485
+ },
+ "accuracy": {
+  "dis1_P": {
+   "tree_val_ham": 0.9605653756339578,
+   "tree_test_ham": 0.8155223880597016,
+   "forest_val_ham": 0.9941089468466183,
+   "forest_test_ham": 0.9444776119402984
+  },
+  "dis1_H": {
+   "tree_val_ham": 0.8590155896831678,
+   "tree_test_ham": 0.6895522388059703,
+   "forest_val_ham": 0.9580818111485279,
+   "forest_test_ham": 0.7866666666666667
+  },
+  "dis2_P": {
+   "tree_val_ham": 0.8844058813429552,
+   "tree_test_ham": 0.7577268195413759,
+   "forest_val_ham": 0.9652975414132466,
+   "forest_test_ham": 0.8839481555333999
+  },
+  "dis2_H": {
+   "tree_val_ham": 0.761889655731467,
+   "tree_test_ham": 0.6630109670987039,
+   "forest_val_ham": 0.8944511168475394,
+   "forest_test_ham": 0.7535393818544367
+  }
+ },
+ "K1": {
+  "agreement_far": {
+   "dis1": 0.9927279507738206,
+   "dis2": 0.9751516337311681
+  },
+  "holds": false
+ }
+}

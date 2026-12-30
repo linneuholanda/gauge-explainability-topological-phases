@@ -1,0 +1,66 @@
+{
+ "block": 1,
+ "rounds": [
+  {
+   "raw_eig_val": 0.6206336190831159,
+   "raw_ham_val": 0.7759970182631383,
+   "raw_eig_test": 0.40915187376725837,
+   "raw_ham_test": 0.6449704142011834,
+   "invariants_eig_val": 0.5637868058143869,
+   "invariants_ham_val": 0.7700335445396944,
+   "invariants_eig_test": 0.4547140039447732,
+   "invariants_ham_test": 0.703155818540434
+  },
+  {
+   "raw_eig_val": 0.6205106224375699,
+   "raw_ham_val": 0.806187103988073,
+   "raw_eig_test": 0.40491124260355027,
+   "raw_ham_test": 0.6548323471400395,
+   "invariants_eig_val": 0.564670145359672,
+   "invariants_ham_val": 0.7935147223257547,
+   "invariants_eig_test": 0.45822485207100594,
+   "invariants_ham_test": 0.6962524654832347
+  },
+  {
+   "raw_eig_val": 0.6187103988073053,
+   "raw_ham_val": 0.7961237420797614,
+   "raw_eig_test": 0.4074260355029586,
+   "raw_ham_test": 0.6627218934911243,
+   "invariants_eig_val": 0.5649571375326128,
+   "invariants_ham_val": 0.7808423406634365,
+   "invariants_eig_test": 0.45987179487179486,
+   "invariants_ham_test": 0.703155818540434
+  },
+  {
+   "raw_eig_val": 0.6187700335445397,
+   "raw_ham_val": 0.8005963473723444,
+   "raw_eig_test": 0.40905325443786983,
+   "raw_ham_test": 0.6518737672583826,
+   "invariants_eig_val": 0.5583451360417443,
+   "invariants_ham_val": 0.772642564293701,
+   "invariants_eig_test": 0.4581163708086785,
+   "invariants_ham_test": 0.6942800788954635
+  },
+  {
+   "raw_eig_val": 0.6185016772269847,
+   "raw_ham_val": 0.7987327618337682,
+   "raw_eig_test": 0.4068639053254438,
+   "raw_ham_test": 0.6558185404339251,
+   "invariants_eig_val": 0.5631457323891167,
+   "invariants_ham_val": 0.7812150577711517,
+   "invariants_eig_test": 0.4609171597633136,
+   "invariants_ham_test": 0.7011834319526628
+  }
+ ],
+ "mean": {
+  "raw_eig_val": 0.6194252702199032,
+  "raw_ham_val": 0.7955273947074171,
+  "raw_eig_test": 0.40748126232741616,
+  "raw_ham_test": 0.654043392504931,
+  "invariants_eig_val": 0.5629809914275066,
+  "invariants_ham_val": 0.7796496459187476,
+  "invariants_eig_test": 0.45836883629191316,
+  "invariants_ham_test": 0.6996055226824458
+ },
+ "seconds": 750.2354550361633
+}

@@ -1,0 +1,36 @@
+{
+ "gauge": "parity_cell0",
+ "hamiltonians": 300,
+ "eigenvectors": 66000,
+ "max_deviation": 6.51e-13,
+ "amplitude": 0.095346,
+ "formula": "x_A(c+m) = \u00b1cos(km + phi/2 + j pi/2)/sqrt(L); k = 0, pi: \u00b1(-1)^{qm}/sqrt(2L)",
+ "options": {
+  "model": "ssh1",
+  "n_cells": 110,
+  "boundary": "periodic",
+  "driver": "numpy",
+  "grid_points": 81,
+  "t_min": -2.0,
+  "t_max": 2.0,
+  "dtype": "float64",
+  "disorder": 0.0,
+  "disorder_pattern": "fixed",
+  "disorder_seed": 0,
+  "disorder_roll": 0,
+  "data_dir": "data",
+  "only": [
+   "closed_form",
+   "parity_pairs",
+   "solver_phase",
+   "solver_sites"
+  ],
+  "cell": 0,
+  "train": 600,
+  "val": 1200,
+  "closed_form_points": 300,
+  "phase_points": 300,
+  "seed": 0,
+  "results": "results/t3"
+ }
+}

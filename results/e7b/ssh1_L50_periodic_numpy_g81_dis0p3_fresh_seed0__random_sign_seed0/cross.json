@@ -1,0 +1,8 @@
+{
+  "rounds": 10,
+  "agree_disordered_all": 0.7602,
+  "agree_clean_all": 0.7598,
+  "n_changed": 4,
+  "agree_disordered_on_changed": 0.75,
+  "agree_clean_on_changed": 0.25
+}

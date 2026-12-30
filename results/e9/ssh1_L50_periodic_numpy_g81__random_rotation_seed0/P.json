@@ -1,0 +1,127 @@
+{
+  "rounds": 100,
+  "mean": {
+    "val": 1.0,
+    "test": 1.0,
+    "val_flat_band": 1.0,
+    "val_not_flat": 1.0
+  },
+  "std": {
+    "val": 0.0,
+    "test": 0.0,
+    "val_flat_band": 0.0,
+    "val_not_flat": 0.0
+  },
+  "rounds_with_flat_band_in_val": 100,
+  "signature": {
+    "share_r0_r1": 1.0,
+    "share_by_range": {
+      "-5": 0.0,
+      "-4": 0.0,
+      "-3": 0.0,
+      "-2": 0.0,
+      "-1": 0.0,
+      "0": 0.48,
+      "1": 0.52,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0
+    },
+    "max_cell_share": 0.0373,
+    "argmax_cell": 17,
+    "uniform_cell_share": 0.02
+  },
+  "trees": {
+    "leaves_mean": 3.0,
+    "depth_mean": 2.0,
+    "top_features_first_3_levels": [
+      [
+        100,
+        "P(A2,B2+0)",
+        7,
+        0.035
+      ],
+      [
+        2251,
+        "P(A45,B45+1)",
+        5,
+        0.025
+      ],
+      [
+        2151,
+        "P(A43,B43+1)",
+        4,
+        0.02
+      ],
+      [
+        1950,
+        "P(A39,B39+0)",
+        4,
+        0.02
+      ],
+      [
+        2050,
+        "P(A41,B41+0)",
+        4,
+        0.02
+      ],
+      [
+        2301,
+        "P(A46,B46+1)",
+        4,
+        0.02
+      ],
+      [
+        651,
+        "P(A13,B13+1)",
+        4,
+        0.02
+      ],
+      [
+        1351,
+        "P(A27,B27+1)",
+        4,
+        0.02
+      ],
+      [
+        50,
+        "P(A1,B1+0)",
+        4,
+        0.02
+      ],
+      [
+        2300,
+        "P(A46,B46+0)",
+        4,
+        0.02
+      ]
+    ]
+  },
+  "round0_splits_first_3_levels": [
+    {
+      "node": 0,
+      "depth": 0,
+      "feature": 0,
+      "name": "P(A0,B0+0)",
+      "threshold": -0.3138558343052864,
+      "samples": 538,
+      "class_fractions": [
+        0.4981,
+        0.5019
+      ]
+    },
+    {
+      "node": 2,
+      "depth": 1,
+      "feature": 2150,
+      "name": "P(A43,B43+0)",
+      "threshold": 0.3138558343052864,
+      "samples": 404,
+      "class_fractions": [
+        0.3317,
+        0.6683
+      ]
+    }
+  ]
+}

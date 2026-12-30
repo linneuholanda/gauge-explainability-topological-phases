@@ -1,0 +1,114 @@
+{
+  "clean_H": {
+    "k1": {
+      "rounds": 100,
+      "val": 0.9944,
+      "test": 0.9203,
+      "val_std": 0.0033,
+      "test_std": 0.03
+    },
+    "k15": {
+      "rounds": 100,
+      "val": 0.9846,
+      "test": 0.8353,
+      "val_std": 0.0092,
+      "test_std": 0.0569
+    }
+  },
+  "clean_P": {
+    "k1": {
+      "rounds": 100,
+      "val": 1.0,
+      "test": 1.0,
+      "val_std": 0.0,
+      "test_std": 0.0
+    },
+    "k15": {
+      "rounds": 100,
+      "val": 1.0,
+      "test": 0.9997,
+      "val_std": 0.0,
+      "test_std": 0.0026
+    }
+  },
+  "parity_plane": {
+    "k1": {
+      "rounds": 20,
+      "val": 1.0,
+      "test": 0.9685,
+      "val_std": 0.0001,
+      "test_std": 0.0027
+    },
+    "k15": {
+      "rounds": 20,
+      "val": 0.9999,
+      "test": 0.9664,
+      "val_std": 0.0002,
+      "test_std": 0.0047
+    }
+  },
+  "disorder_dis0p3_P": {
+    "k1": {
+      "rounds": 100,
+      "val": 0.9998,
+      "test": 0.9947,
+      "val_std": 0.0,
+      "test_std": 0.0007
+    },
+    "k15": {
+      "rounds": 100,
+      "val": 0.9998,
+      "test": 0.9901,
+      "val_std": 0.0,
+      "test_std": 0.0106
+    }
+  },
+  "disorder_dis1_P": {
+    "k1": {
+      "rounds": 100,
+      "val": 0.9958,
+      "test": 0.9519,
+      "val_std": 0.0005,
+      "test_std": 0.0037
+    },
+    "k15": {
+      "rounds": 100,
+      "val": 0.9957,
+      "test": 0.9481,
+      "val_std": 0.0004,
+      "test_std": 0.0087
+    }
+  },
+  "disorder_dis2_P": {
+    "k1": {
+      "rounds": 100,
+      "val": 0.9612,
+      "test": 0.8622,
+      "val_std": 0.0017,
+      "test_std": 0.0073
+    },
+    "k15": {
+      "rounds": 100,
+      "val": 0.9638,
+      "test": 0.8616,
+      "val_std": 0.0019,
+      "test_std": 0.0081
+    }
+  },
+  "disorder_dis4_P": {
+    "k1": {
+      "rounds": 100,
+      "val": 0.8028,
+      "test": 0.6974,
+      "val_std": 0.006,
+      "test_std": 0.0115
+    },
+    "k15": {
+      "rounds": 100,
+      "val": 0.8204,
+      "test": 0.7178,
+      "val_std": 0.0061,
+      "test_std": 0.0091
+    }
+  }
+}

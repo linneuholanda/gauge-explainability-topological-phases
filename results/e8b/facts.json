@@ -1,0 +1,34 @@
+{
+ "invariants_differ_fraction_eigenvectors": 0.0014921630094043886,
+ "invariants_differ_hamiltonians": 170,
+ "projector_max_spread_over_cells": 6.741920159086303e-16,
+ "dominant_range_vs_W": {
+  "r=-3,W=2": 2,
+  "r=-2,W=0": 117,
+  "r=-2,W=1": 857,
+  "r=-2,W=2": 1279,
+  "r=-1,W=-1": 12,
+  "r=-1,W=1": 916,
+  "r=-1,W=2": 7,
+  "r=0,W=-1": 7,
+  "r=0,W=0": 916,
+  "r=0,W=2": 12,
+  "r=1,W=-1": 1279,
+  "r=1,W=0": 857,
+  "r=1,W=1": 117,
+  "r=2,W=-1": 2
+ },
+ "dominant_range_best_map": {
+  "-3": 2,
+  "-2": 2,
+  "-1": 1,
+  "0": 0,
+  "1": -1,
+  "2": -1
+ },
+ "dominant_range_rule_accuracy": 0.6887147335423197,
+ "projector_winding_sign": 1,
+ "projector_winding_accuracy_all": 1.0,
+ "projector_winding_accuracy_pool": 1.0,
+ "projector_winding_accuracy_test": 1.0
+}

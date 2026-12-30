@@ -1,0 +1,82 @@
+{
+ "numpy": {
+  "vectors": 28800,
+  "beta_in_0_or_pi2_within_0.01": 1.0,
+  "beta_mod_pi_histogram_12_bins": [
+   8992,
+   0,
+   0,
+   0,
+   0,
+   5065,
+   9335,
+   0,
+   0,
+   0,
+   0,
+   5408
+  ],
+  "A0_positive_fraction": 0.4993
+ },
+ "ev": {
+  "vectors": 28800,
+  "beta_in_0_or_pi2_within_0.01": 0.5691,
+  "beta_mod_pi_histogram_12_bins": [
+   7139,
+   84,
+   37,
+   27,
+   86,
+   7025,
+   7141,
+   84,
+   37,
+   27,
+   86,
+   7027
+  ],
+  "A0_positive_fraction": 0.4956
+ },
+ "evr": {
+  "vectors": 28800,
+  "beta_in_0_or_pi2_within_0.01": 0.1869,
+  "beta_mod_pi_histogram_12_bins": [
+   6241,
+   569,
+   293,
+   297,
+   573,
+   6427,
+   6241,
+   569,
+   293,
+   297,
+   573,
+   6427
+  ],
+  "A0_positive_fraction": 0.4812
+ },
+ "options": {
+  "model": "ssh1",
+  "n_cells": 50,
+  "boundary": "periodic",
+  "driver": "numpy",
+  "grid_points": 81,
+  "t_min": -2.0,
+  "t_max": 2.0,
+  "dtype": "float64",
+  "disorder": 0.0,
+  "disorder_pattern": "fixed",
+  "disorder_seed": 0,
+  "disorder_roll": 0,
+  "data_dir": "data",
+  "only": null,
+  "cell": 0,
+  "train": 600,
+  "val": 1200,
+  "closed_form_points": 300,
+  "phase_points": 300,
+  "seed": 0,
+  "results": "results/t3"
+ }
+}

@@ -1,0 +1,190 @@
+{
+  "rounds": 20,
+  "sites": [
+    "A_0",
+    "A_12"
+  ],
+  "k_not_0_pi": true,
+  "mean": {
+    "val_tree": 0.9981,
+    "val_analytic": 1.0,
+    "val_agreement": 0.9981,
+    "test_tree": 0.7315,
+    "test_analytic": 1.0,
+    "test_agreement": 0.7315
+  },
+  "std": {
+    "val_tree": 0.0014,
+    "val_analytic": 0.0,
+    "val_agreement": 0.0014,
+    "test_tree": 0.0329,
+    "test_analytic": 0.0,
+    "test_agreement": 0.0329
+  },
+  "test_errors": 519704,
+  "median_opposite_curve_distance_errors": 0.01963,
+  "median_opposite_curve_distance_correct": 0.02374,
+  "round0_tree": {
+    "summary": {
+      "leaves": 41,
+      "depth": 10,
+      "nodes": 81,
+      "features_by_level": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "splits_first_4_levels": [
+      {
+        "node": 0,
+        "depth": 0,
+        "feature": 0,
+        "name": "A_0",
+        "threshold": 0.03659533150494099,
+        "samples": 53800,
+        "class_fractions": [
+          0.4981,
+          0.5019
+        ]
+      },
+      {
+        "node": 1,
+        "depth": 1,
+        "feature": 1,
+        "name": "A_12",
+        "threshold": 0.1393539011478424,
+        "samples": 14988,
+        "class_fractions": [
+          0.7395,
+          0.2605
+        ]
+      },
+      {
+        "node": 2,
+        "depth": 2,
+        "feature": 1,
+        "name": "A_12",
+        "threshold": 0.026447750627994537,
+        "samples": 13024,
+        "class_fractions": [
+          0.8099,
+          0.1901
+        ]
+      },
+      {
+        "node": 3,
+        "depth": 3,
+        "feature": 1,
+        "name": "A_12",
+        "threshold": -0.017913391813635826,
+        "samples": 8544,
+        "class_fractions": [
+          0.7121,
+          0.2879
+        ]
+      },
+      {
+        "node": 18,
+        "depth": 3,
+        "feature": 1,
+        "name": "A_12",
+        "threshold": 0.13862916827201843,
+        "samples": 4480,
+        "class_fractions": [
+          0.9964,
+          0.0036
+        ]
+      },
+      {
+        "node": 23,
+        "depth": 2,
+        "feature": 0,
+        "name": "A_0",
+        "threshold": 0.004449711414054036,
+        "samples": 1964,
+        "class_fractions": [
+          0.2729,
+          0.7271
+        ]
+      },
+      {
+        "node": 26,
+        "depth": 1,
+        "feature": 0,
+        "name": "A_0",
+        "threshold": 0.13660446554422379,
+        "samples": 38812,
+        "class_fractions": [
+          0.4049,
+          0.5951
+        ]
+      },
+      {
+        "node": 27,
+        "depth": 2,
+        "feature": 1,
+        "name": "A_12",
+        "threshold": 0.12898343801498413,
+        "samples": 23824,
+        "class_fractions": [
+          0.1944,
+          0.8056
+        ]
+      },
+      {
+        "node": 28,
+        "depth": 3,
+        "feature": 1,
+        "name": "A_12",
+        "threshold": 0.06276698037981987,
+        "samples": 19560,
+        "class_fractions": [
+          0.2368,
+          0.7632
+        ]
+      },
+      {
+        "node": 58,
+        "depth": 2,
+        "feature": 1,
+        "name": "A_12",
+        "threshold": -0.14108655601739883,
+        "samples": 14988,
+        "class_fractions": [
+          0.7395,
+          0.2605
+        ]
+      },
+      {
+        "node": 60,
+        "depth": 3,
+        "feature": 1,
+        "name": "A_12",
+        "threshold": 0.14029858261346817,
+        "samples": 14272,
+        "class_fractions": [
+          0.7766,
+          0.2234
+        ]
+      }
+    ]
+  },
+  "distance_ratio_errors_over_correct": 0.827
+}

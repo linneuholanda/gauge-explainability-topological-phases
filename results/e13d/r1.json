@@ -1,0 +1,123 @@
+{
+ "round": 1,
+ "sizes": {
+  "train": 272,
+  "val": 2448,
+  "test": 480
+ },
+ "acc": {
+  "carriers/tree": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "carriers/forest": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "carriers/1nn": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "blind_union/tree": {
+   "val": 0.7704248366013072,
+   "test": 0.6833333333333333
+  },
+  "blind_union/forest": {
+   "val": 0.9983660130718954,
+   "test": 1.0
+  },
+  "blind_union/1nn": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "B_invariant/tree": {
+   "val": 0.5,
+   "test": 0.5
+  },
+  "B_invariant/forest": {
+   "val": 0.5,
+   "test": 0.5
+  },
+  "B_invariant/1nn": {
+   "val": 0.5016339869281046,
+   "test": 0.5145833333333333
+  },
+  "Cprime_invariant/tree": {
+   "val": 0.5,
+   "test": 0.5
+  },
+  "Cprime_invariant/forest": {
+   "val": 0.5,
+   "test": 0.5
+  },
+  "Cprime_invariant/1nn": {
+   "val": 0.5049019607843137,
+   "test": 0.5104166666666666
+  },
+  "all/tree": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "all/forest": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "all/1nn": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "threeclass_all/tree": {
+   "val": 0.9784509046554177,
+   "test": 0.6341463414634146
+  },
+  "threeclass_all/forest": {
+   "val": 1.0,
+   "test": 0.9817073170731707
+  }
+ },
+ "attr": {
+  "tree/impurity": {
+   "carriers": 1.0,
+   "B_only": 0.0,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.0,
+   "diagonal_(+-1,+-1)": 0.0
+  },
+  "tree/treeshap": {
+   "carriers": 1.0,
+   "B_only": 0.0,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.0,
+   "diagonal_(+-1,+-1)": 0.0
+  },
+  "forest/impurity": {
+   "carriers": 0.9962645539840341,
+   "B_only": 0.0,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.003735446015965841,
+   "diagonal_(+-1,+-1)": 0.18649680604605673
+  },
+  "forest/treeshap": {
+   "carriers": 0.9947945197645722,
+   "B_only": 0.0,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.005205480235427792,
+   "diagonal_(+-1,+-1)": 0.19567887703112274
+  },
+  "threeclass_tree/impurity": {
+   "carriers": 0.9634704170606089,
+   "B_only": 0.0,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.036529582939391216,
+   "diagonal_(+-1,+-1)": 0.9634704170606089
+  },
+  "threeclass_forest/impurity": {
+   "carriers": 0.796701349206821,
+   "B_only": 0.0023064218644009643,
+   "Cprime_only": 0.00013682852252539055,
+   "both_invariant": 0.20085540040625272,
+   "diagonal_(+-1,+-1)": 0.44952676877403286
+  }
+ },
+ "seconds": 2.1
+}

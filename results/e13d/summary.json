@@ -1,0 +1,189 @@
+{
+ "accuracy": {
+  "carriers/tree": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "carriers/forest": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "carriers/1nn": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "blind_union/tree": {
+   "val": 0.759967320261438,
+   "test": 0.75
+  },
+  "blind_union/forest": {
+   "val": 0.9995915032679739,
+   "test": 1.0
+  },
+  "blind_union/1nn": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "B_invariant/tree": {
+   "val": 0.5,
+   "test": 0.5
+  },
+  "B_invariant/forest": {
+   "val": 0.5,
+   "test": 0.5
+  },
+  "B_invariant/1nn": {
+   "val": 0.4984477124183007,
+   "test": 0.5033333333333333
+  },
+  "Cprime_invariant/tree": {
+   "val": 0.5,
+   "test": 0.5
+  },
+  "Cprime_invariant/forest": {
+   "val": 0.5,
+   "test": 0.5
+  },
+  "Cprime_invariant/1nn": {
+   "val": 0.5025326797385621,
+   "test": 0.5020833333333333
+  },
+  "all/tree": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "all/forest": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "all/1nn": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "threeclass_all/tree": {
+   "val": 0.9777363500623796,
+   "test": 0.7491869918699188
+  },
+  "threeclass_all/forest": {
+   "val": 0.9997970367363507,
+   "test": 0.9800813008130081
+  }
+ },
+ "attribution_shares": {
+  "tree/impurity": {
+   "carriers": 1.0,
+   "B_only": 0.0,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.0,
+   "diagonal_(+-1,+-1)": 0.2
+  },
+  "tree/treeshap": {
+   "carriers": 1.0,
+   "B_only": 0.0,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.0,
+   "diagonal_(+-1,+-1)": 0.2
+  },
+  "forest/impurity": {
+   "carriers": 0.9960937437814816,
+   "B_only": 0.00024748714561007186,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.0036587690729081935,
+   "diagonal_(+-1,+-1)": 0.27940683269697203
+  },
+  "forest/treeshap": {
+   "carriers": 0.9953024624959308,
+   "B_only": 0.0002893158000413526,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.004408221704027739,
+   "diagonal_(+-1,+-1)": 0.27822195757609636
+  },
+  "threeclass_tree/impurity": {
+   "carriers": 0.9595459954191385,
+   "B_only": 0.0,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.04045400458086137,
+   "diagonal_(+-1,+-1)": 0.9556017218825403
+  },
+  "threeclass_forest/impurity": {
+   "carriers": 0.8142889587536573,
+   "B_only": 0.0020967987532742333,
+   "Cprime_only": 0.0016430604691652494,
+   "both_invariant": 0.18197118202390314,
+   "diagonal_(+-1,+-1)": 0.4135805946928116
+  }
+ },
+ "scores": {
+  "R0": {
+   "values": {
+    "B_invariant/tree": [
+     0.5
+    ],
+    "B_invariant/forest": [
+     0.5
+    ],
+    "B_invariant/1nn": [
+     0.494689542484,
+     0.495506535948,
+     0.498366013072,
+     0.5,
+     0.501633986928,
+     0.50204248366,
+     0.502083333333,
+     0.514583333333
+    ],
+    "Cprime_invariant/tree": [
+     0.5
+    ],
+    "Cprime_invariant/forest": [
+     0.5
+    ],
+    "Cprime_invariant/1nn": [
+     0.491666666667,
+     0.49795751634,
+     0.5,
+     0.50204248366,
+     0.503676470588,
+     0.50408496732,
+     0.504901960784,
+     0.508333333333,
+     0.510416666667
+    ]
+   },
+   "pass": false
+  },
+  "R1": {
+   "acc": {
+    "tree": {
+     "val": 1.0,
+     "test": 1.0
+    },
+    "forest": {
+     "val": 1.0,
+     "test": 1.0
+    }
+   },
+   "pass": true
+  },
+  "R2": {
+   "carrier_share": {
+    "tree/impurity": 1.0,
+    "tree/treeshap": 1.0,
+    "forest/impurity": 0.9960937437814816,
+    "forest/treeshap": 0.9953024624959308
+   },
+   "pass": true
+  },
+  "R3": {
+   "1nn": 1.0,
+   "forest": 0.9995915032679739,
+   "tree": 0.759967320261438,
+   "a": true,
+   "b": true,
+   "c": true,
+   "pass": true
+  },
+  "falsifier_fired": false
+ },
+ "rounds": 5
+}

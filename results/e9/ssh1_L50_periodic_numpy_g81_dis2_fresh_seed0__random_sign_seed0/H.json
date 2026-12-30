@@ -1,0 +1,151 @@
+{
+  "rounds": 100,
+  "mean": {
+    "val": 0.7701,
+    "test": 0.6584,
+    "val_flat_band": 0.6279,
+    "val_not_flat": 0.7701
+  },
+  "std": {
+    "val": 0.0093,
+    "test": 0.013,
+    "val_flat_band": 0.4834,
+    "val_not_flat": 0.0093
+  },
+  "rounds_with_flat_band_in_val": 86,
+  "signature": {
+    "share_t1": 0.4746,
+    "share_t2": 0.5254,
+    "max_cell_share": 0.0263,
+    "argmax_cell": 37,
+    "uniform_cell_share": 0.02
+  },
+  "trees": {
+    "leaves_mean": 37.5,
+    "depth_mean": 13.9,
+    "top_features_first_3_levels": [
+      [
+        77,
+        "t2_38",
+        16,
+        0.0254
+      ],
+      [
+        7,
+        "t2_3",
+        12,
+        0.0191
+      ],
+      [
+        53,
+        "t2_26",
+        12,
+        0.0191
+      ],
+      [
+        35,
+        "t2_17",
+        11,
+        0.0175
+      ],
+      [
+        97,
+        "t2_48",
+        11,
+        0.0175
+      ],
+      [
+        34,
+        "t1_17",
+        11,
+        0.0175
+      ],
+      [
+        83,
+        "t2_41",
+        11,
+        0.0175
+      ],
+      [
+        59,
+        "t2_29",
+        11,
+        0.0175
+      ],
+      [
+        29,
+        "t2_14",
+        10,
+        0.0159
+      ],
+      [
+        75,
+        "t2_37",
+        10,
+        0.0159
+      ]
+    ]
+  },
+  "round0_splits_first_3_levels": [
+    {
+      "node": 0,
+      "depth": 0,
+      "feature": 65,
+      "name": "t2_32",
+      "threshold": -1.8271199464797974,
+      "samples": 561,
+      "class_fractions": [
+        0.6275,
+        0.3725
+      ]
+    },
+    {
+      "node": 1,
+      "depth": 1,
+      "feature": 42,
+      "name": "t1_21",
+      "threshold": -2.0258259773254395,
+      "samples": 39,
+      "class_fractions": [
+        0.0256,
+        0.9744
+      ]
+    },
+    {
+      "node": 4,
+      "depth": 1,
+      "feature": 71,
+      "name": "t2_35",
+      "threshold": 1.278196632862091,
+      "samples": 522,
+      "class_fractions": [
+        0.6724,
+        0.3276
+      ]
+    },
+    {
+      "node": 5,
+      "depth": 2,
+      "feature": 19,
+      "name": "t2_9",
+      "threshold": -2.1038455963134766,
+      "samples": 433,
+      "class_fractions": [
+        0.7621,
+        0.2379
+      ]
+    },
+    {
+      "node": 54,
+      "depth": 2,
+      "feature": 78,
+      "name": "t1_39",
+      "threshold": 1.541318655014038,
+      "samples": 89,
+      "class_fractions": [
+        0.236,
+        0.764
+      ]
+    }
+  ]
+}

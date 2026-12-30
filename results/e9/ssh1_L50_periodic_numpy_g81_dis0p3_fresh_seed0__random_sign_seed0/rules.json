@@ -1,0 +1,26 @@
+{
+  "P_one_cell": {
+    "pool": 0.9977,
+    "test": 0.9384
+  },
+  "P_summed": {
+    "pool": 1.0,
+    "test": 0.997
+  },
+  "P_mean_log": {
+    "pool": 1.0,
+    "test": 0.999
+  },
+  "H_one_cell": {
+    "pool": 0.9852,
+    "test": 0.7825
+  },
+  "H_summed": {
+    "pool": 1.0,
+    "test": 0.996
+  },
+  "H_mean_log": {
+    "pool": 1.0,
+    "test": 1.0
+  }
+}

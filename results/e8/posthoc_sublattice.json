@@ -1,0 +1,16 @@
+{
+ "parity0": {
+  "A_share": 0.7382693877957603,
+  "relative_std": 0.6051931735133379
+ },
+ "parity10": {
+  "A_share": 0.7366049809188138,
+  "relative_std": 0.6058575098733741
+ },
+ "random_rotation": {
+  "A_share": 0.5003803959877511,
+  "relative_std": 0.02358460265309245
+ },
+ "cos_rolled_centred": 0.9913222604283669,
+ "cos_unrolled_centred": -0.2047232403909416
+}

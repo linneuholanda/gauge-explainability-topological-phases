@@ -1,0 +1,9 @@
+{
+  "labelled": 6555,
+  "nan": 6,
+  "changed": 440,
+  "changed_fraction": 0.0688,
+  "changed_median_abs_t": 0.68,
+  "changed_median_clean_relgap": 0.167,
+  "twisted_winding_check": "200/200"
+}

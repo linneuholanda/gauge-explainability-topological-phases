@@ -1,0 +1,49 @@
+{
+ "numpy": {
+  "vectors": 30000,
+  "beta_in_0_or_pi2_within_0.01": 1.0,
+  "beta_mod_pi_histogram_12_bins": [
+   9367,
+   0,
+   0,
+   0,
+   0,
+   5345,
+   9655,
+   0,
+   0,
+   0,
+   0,
+   5633
+  ],
+  "A0_positive_fraction": 0.49
+ },
+ "options": {
+  "model": "ssh1",
+  "n_cells": 51,
+  "boundary": "periodic",
+  "driver": "numpy",
+  "grid_points": 81,
+  "t_min": -2.0,
+  "t_max": 2.0,
+  "dtype": "float64",
+  "disorder": 0.0,
+  "disorder_pattern": "fixed",
+  "disorder_seed": 0,
+  "disorder_roll": 0,
+  "data_dir": "data",
+  "only": [
+   "closed_form",
+   "parity_pairs",
+   "solver_phase",
+   "solver_sites"
+  ],
+  "cell": 0,
+  "train": 600,
+  "val": 1200,
+  "closed_form_points": 300,
+  "phase_points": 300,
+  "seed": 0,
+  "results": "results/t3"
+ }
+}

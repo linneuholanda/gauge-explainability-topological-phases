@@ -1,0 +1,246 @@
+{
+ "rounds": {
+  "numpy": 5,
+  "shift7": 5,
+  "random_sign": 5,
+  "parity0": 5,
+  "parity10": 5,
+  "random_rotation": 5,
+  "P": 5
+ },
+ "M1": {
+  "values": {
+   "shift7_vs_numpy/impurity/tree": 0.9959547353527554,
+   "shift7_vs_numpy/impurity/forest": 0.9952343113952316,
+   "shift7_vs_numpy/permutation/tree": 0.9987570775129844,
+   "shift7_vs_numpy/permutation/forest": 0.9740075196974363,
+   "shift7_vs_numpy/shap_path/tree": 0.9976585634963456,
+   "shift7_vs_numpy/shap_path/forest": 0.9916747035069202,
+   "shift7_vs_numpy/shap_int/tree": 0.9972454313959576,
+   "shift7_vs_numpy/shap_int/forest": 0.9909595265879165,
+   "shift7_vs_numpy/onmanifold/tree": 0.9973712702095282,
+   "shift7_vs_numpy/onmanifold/forest": 0.9969871202582118,
+   "shift7_vs_numpy/onmanifold/1nn": 0.9972547772267994,
+   "parity10_vs_parity0/impurity/tree": 0.9977034413788812,
+   "parity10_vs_parity0/impurity/forest": 0.9954325551711558,
+   "parity10_vs_parity0/permutation/tree": 0.9984881140145184,
+   "parity10_vs_parity0/permutation/forest": 0.9993375566861671,
+   "parity10_vs_parity0/shap_path/tree": 0.9987950368867523,
+   "parity10_vs_parity0/shap_path/forest": 0.9955409801850706,
+   "parity10_vs_parity0/shap_int/tree": 0.9975653958063299,
+   "parity10_vs_parity0/shap_int/forest": 0.995997234601644,
+   "parity10_vs_parity0/onmanifold/tree": 0.9971450106769687,
+   "parity10_vs_parity0/onmanifold/forest": 0.9972424451014059,
+   "parity10_vs_parity0/onmanifold/1nn": 0.9972483102859122
+  },
+  "holds": true
+ },
+ "M2": {
+  "top6": {
+   "impurity/tree": 0.1829115371548057,
+   "impurity/forest": 0.07219738855139746,
+   "permutation/tree": 0.25759689817338055,
+   "permutation/forest": 0.10153744825359573,
+   "shap_path/tree": 0.22276022987446792,
+   "shap_path/forest": 0.08777607990091818,
+   "shap_int/tree": 0.21554943643735267,
+   "shap_int/forest": 0.08563546479957038
+  },
+  "holds": false,
+  "falsifier_any_above_0.3": false
+ },
+ "M3": {
+  "top_site": {
+   "impurity/tree": 0,
+   "impurity/forest": 0,
+   "permutation/tree": 0,
+   "permutation/forest": 0,
+   "shap_path/tree": 0,
+   "shap_path/forest": 0,
+   "shap_int/tree": 0,
+   "shap_int/forest": 0
+  },
+  "cell0_rank_from_bottom": {
+   "tree": 0,
+   "forest": 0,
+   "1nn": 0
+  },
+  "holds": true
+ },
+ "M3_random_sign_report": {
+  "impurity/tree": 0,
+  "impurity/forest": 1,
+  "permutation/tree": 51,
+  "permutation/forest": 51,
+  "shap_path/tree": 51,
+  "shap_path/forest": 51,
+  "shap_int/tree": 50,
+  "shap_int/forest": 51
+ },
+ "M4": {
+  "values": {
+   "parity0": {
+    "pairs": {
+     "tree-forest": 0.9996330250280712,
+     "tree-1nn": 0.9996629123443882,
+     "forest-1nn": 0.9999293100684847
+    },
+    "vs_exact": {
+     "tree": 0.9996629123443882,
+     "forest": 0.9999293100684847,
+     "1nn": 1.0
+    },
+    "offmanifold_tree_forest": {
+     "permutation": 0.8951268493341342,
+     "shap_int": 0.8444867301916721
+    },
+    "val_ref_report": {
+     "pairs": {
+      "tree-forest": 0.9997949193141141,
+      "tree-1nn": 0.9998191039636065,
+      "forest-1nn": 0.9999321242004897
+     },
+     "vs_exact": {
+      "tree": 0.9998191039636065,
+      "forest": 0.9999321242004897,
+      "1nn": 1.0000000000000002
+     }
+    }
+   },
+   "random_sign": {
+    "pairs": {
+     "tree-forest": 0.9981109317144728,
+     "tree-1nn": 0.9983718868232908,
+     "forest-1nn": 0.9997535215826832
+    },
+    "vs_exact": {
+     "tree": 0.9983718868232908,
+     "forest": 0.9997535215826832,
+     "1nn": 1.0000000000000002
+    },
+    "offmanifold_tree_forest": {
+     "permutation": 0.9423930605567123,
+     "shap_int": 0.9290501737870974
+    },
+    "val_ref_report": {
+     "pairs": {
+      "tree-forest": 0.9979854396959489,
+      "tree-1nn": 0.998156203260726,
+      "forest-1nn": 0.9997620203742268
+     },
+     "vs_exact": {
+      "tree": 0.998156203260726,
+      "forest": 0.9997620203742268,
+      "1nn": 1.0
+     }
+    }
+   }
+  },
+  "holds": true
+ },
+ "M5": {
+  "fraction_r01": {
+   "impurity/tree": 1.0,
+   "impurity/forest": 0.8096838483226405,
+   "permutation/tree": 1.0,
+   "permutation/forest": NaN,
+   "shap_path/tree": 1.0,
+   "shap_path/forest": 0.819520385630099,
+   "shap_int/tree": 1.0,
+   "shap_int/forest": 0.8572373520267857
+  },
+  "method_cosines": {
+   "tree:impurity-permutation": 0.9999999999999999,
+   "tree:impurity-shap_path": 0.9999999999999999,
+   "tree:impurity-shap_int": 0.9999999999999999,
+   "tree:permutation-shap_path": 0.9999999999999999,
+   "tree:permutation-shap_int": 0.9999999999999999,
+   "tree:shap_path-shap_int": 0.9999999999999999,
+   "forest:impurity-permutation": NaN,
+   "forest:impurity-shap_path": 0.9999673476982368,
+   "forest:impurity-shap_int": 0.9992247934452294,
+   "forest:permutation-shap_path": NaN,
+   "forest:permutation-shap_int": NaN,
+   "forest:shap_path-shap_int": 0.999478694313445
+  },
+  "rounds_without_mass": {
+   "impurity/tree": 0,
+   "impurity/forest": 0,
+   "permutation/tree": 0,
+   "permutation/forest": 5,
+   "shap_path/tree": 0,
+   "shap_path/forest": 0,
+   "shap_int/tree": 0,
+   "shap_int/forest": 0
+  },
+  "holds": false
+ },
+ "accuracy": {
+  "numpy": {
+   "tree_val_eig": 0.9688600015913632,
+   "tree_val_ham": 0.9835349651395153,
+   "tree_test_eig": 0.7536904761904762,
+   "tree_test_ham": 1.0,
+   "forest_val_eig": 0.974822267023659,
+   "forest_val_ham": 0.9835349651395153,
+   "forest_test_eig": 0.9117956349206349,
+   "forest_test_ham": 1.0
+  },
+  "shift7": {
+   "tree_val_eig": 0.9691812076217177,
+   "tree_val_ham": 0.9835349651395153,
+   "tree_test_eig": 0.7524107142857142,
+   "tree_test_ham": 0.9998015873015873,
+   "forest_val_eig": 0.9746454346372883,
+   "forest_val_ham": 0.9835349651395153,
+   "forest_test_eig": 0.9170853174603175,
+   "forest_test_ham": 1.0
+  },
+  "random_sign": {
+   "tree_val_eig": 0.9588144485647575,
+   "tree_val_ham": 0.9835349651395153,
+   "tree_test_eig": 0.7367519841269841,
+   "tree_test_ham": 0.9962301587301587,
+   "forest_val_eig": 0.9652122265351208,
+   "forest_val_ham": 0.9835349651395153,
+   "forest_test_eig": 0.9024960317460318,
+   "forest_test_ham": 1.0
+  },
+  "parity0": {
+   "tree_val_eig": 0.9630197830779297,
+   "tree_val_ham": 0.9835349651395153,
+   "tree_test_eig": 0.735111111111111,
+   "tree_test_ham": 0.984920634920635,
+   "forest_val_eig": 0.9643059887459196,
+   "forest_val_ham": 0.9835349651395153,
+   "forest_test_eig": 0.9346865079365079,
+   "forest_test_ham": 1.0
+  },
+  "parity10": {
+   "tree_val_eig": 0.9630568142022582,
+   "tree_val_ham": 0.9835349651395153,
+   "tree_test_eig": 0.7378253968253968,
+   "tree_test_ham": 0.9825396825396826,
+   "forest_val_eig": 0.9641746252567593,
+   "forest_val_ham": 0.9835349651395153,
+   "forest_test_eig": 0.9355039682539683,
+   "forest_test_ham": 1.0
+  },
+  "random_rotation": {
+   "tree_val_eig": 0.9084819985900724,
+   "tree_val_ham": 0.9963337321877546,
+   "tree_test_eig": 0.6544246031746032,
+   "tree_test_ham": 0.9525793650793652,
+   "forest_val_eig": 0.945103812125884,
+   "forest_val_ham": 0.996703749484961,
+   "forest_test_eig": 0.7614186507936508,
+   "forest_test_ham": 0.9551587301587302
+  },
+  "P": {
+   "tree_val_ham": 1.0,
+   "tree_test_ham": 1.0,
+   "forest_val_ham": 1.0,
+   "forest_test_ham": 1.0
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+  "dataset": {
+    "model": "ssh1",
+    "n_cells": 50,
+    "n_sites": 100,
+    "boundary": "open",
+    "grid_points": 81,
+    "t_range": [
+      -2.0,
+      2.0
+    ],
+    "n_hamiltonians": 6561,
+    "driver": "numpy",
+    "winding_nk": 100,
+    "dtype": "float64",
+    "eigenvector_order": "descending eigenvalue",
+    "site_order": "A_0, B_0, A_1, B_1, ...",
+    "hoppings": "A_n-B_n: t1, A_n-B_{n+1}: t2",
+    "disorder": null,
+    "twist": null,
+    "parameters": "(t1, t2)",
+    "versions": {
+      "python": "3.13.18",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1"
+    },
+    "blas_lapack": "scipy-openblas 0.3.34.237.2",
+    "created": "2026-12-29 20:25:41",
+    "seconds": 5.7,
+    "gauges": [
+      {
+        "gauge": "random_rotation",
+        "seed": 0,
+        "source": "ssh1_L50_open_numpy_g81",
+        "degeneracy_tol": 1e-08,
+        "subset": null,
+        "created": "2026-12-29 20:31:16",
+        "seconds": 2.3
+      }
+    ]
+  },
+  "feature_set": "X",
+  "protocol": {
+    "classifier": "tree",
+    "train_fraction": 0.1,
+    "n_estimators": 25,
+    "test_rule": "relgap",
+    "test_fraction": 0.15317786922725193,
+    "test_eps": 0.01,
+    "test_nk": null,
+    "seed": 0,
+    "transforms": "paper",
+    "group": "ray"
+  }
+}

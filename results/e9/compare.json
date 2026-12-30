@@ -1,0 +1,7 @@
+{
+  "max_abs_diff_numpy_evr": 0.0010479148593275298,
+  "max_abs_diff_numpy_rotation": 0.01877100238016305,
+  "signature_cosine_clean_evr": 1.0,
+  "signature_cosine_clean_rotation": 1.0,
+  "signature_cosine_evr_rotation": 1.0
+}

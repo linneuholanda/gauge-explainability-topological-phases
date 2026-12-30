@@ -1,0 +1,8 @@
+# Generated datasets (regenerate with scripts/generate_dataset.py)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

@@ -1,0 +1,75 @@
+{
+  "model": "ssh1",
+  "n_cells": 50,
+  "feature_set": "DST_SO",
+  "rounds": 100,
+  "accuracy_mean": {
+    "eig_train": 0.9904,
+    "eig_val": 0.6853,
+    "eig_test": 0.4248,
+    "ham_train": 1.0,
+    "ham_val": 0.9581,
+    "ham_test": 0.1972
+  },
+  "accuracy_std": {
+    "eig_train": 0.0011,
+    "eig_val": 0.0037,
+    "eig_test": 0.0109,
+    "ham_train": 0.0,
+    "ham_val": 0.0135,
+    "ham_test": 0.0844
+  },
+  "paper": {
+    "eig_val": 0.9456,
+    "eig_test": 0.7818,
+    "ham_val": 0.9854,
+    "ham_test": 0.9399
+  },
+  "split": {
+    "test": 1008,
+    "pool": 5392,
+    "train": 539,
+    "group": "ray",
+    "test_groups": 344,
+    "pool_groups": 1614,
+    "test_rule": "relgap",
+    "test_gap_max": 0.096774,
+    "pool_gap_min": 0.098039,
+    "gapless_excluded": 161,
+    "gapless_passing_test_criterion": 0,
+    "test_baseline": 0.5,
+    "pool_composition": {
+      "0": 0.5,
+      "1": 0.5
+    },
+    "test_composition": {
+      "0": 0.5,
+      "1": 0.5
+    }
+  },
+  "paper_split": {
+    "test": 1005,
+    "pool": 5556,
+    "train": 556,
+    "baseline": 0.5521
+  },
+  "signature_top": [
+    [
+      0,
+      0.3873
+    ],
+    [
+      28,
+      0.2657
+    ],
+    [
+      18,
+      0.1743
+    ],
+    [
+      30,
+      0.1728
+    ]
+  ],
+  "top6_share": 1.0
+}

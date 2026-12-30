@@ -1,0 +1,187 @@
+{
+  "rounds": 100,
+  "mean": {
+    "val": 0.6973,
+    "test": 0.641,
+    "val_flat_band": 0.7032,
+    "val_not_flat": 0.6972
+  },
+  "std": {
+    "val": 0.0117,
+    "test": 0.0169,
+    "val_flat_band": 0.1306,
+    "val_not_flat": 0.0118
+  },
+  "rounds_with_flat_band_in_val": 98,
+  "signature": {
+    "share_r0_r1": 0.2572,
+    "share_by_range": {
+      "-5": 0.0139,
+      "-4": 0.0202,
+      "-3": 0.0189,
+      "-2": 0.0152,
+      "-1": 0.0176,
+      "0": 0.1376,
+      "1": 0.1196,
+      "2": 0.0171,
+      "3": 0.0213,
+      "4": 0.0146,
+      "5": 0.0195
+    },
+    "max_cell_share": 0.0294,
+    "argmax_cell": 0,
+    "uniform_cell_share": 0.02
+  },
+  "trees": {
+    "leaves_mean": 33.1,
+    "depth_mean": 9.9,
+    "top_features_first_3_levels": [
+      [
+        401,
+        "P(A8,B8+1)",
+        9,
+        0.0135
+      ],
+      [
+        801,
+        "P(A16,B16+1)",
+        7,
+        0.0105
+      ],
+      [
+        2150,
+        "P(A43,B43+0)",
+        7,
+        0.0105
+      ],
+      [
+        50,
+        "P(A1,B1+0)",
+        7,
+        0.0105
+      ],
+      [
+        1900,
+        "P(A38,B38+0)",
+        6,
+        0.009
+      ],
+      [
+        2400,
+        "P(A48,B48+0)",
+        6,
+        0.009
+      ],
+      [
+        2350,
+        "P(A47,B47+0)",
+        6,
+        0.009
+      ],
+      [
+        950,
+        "P(A19,B19+0)",
+        5,
+        0.0075
+      ],
+      [
+        1801,
+        "P(A36,B36+1)",
+        5,
+        0.0075
+      ],
+      [
+        850,
+        "P(A17,B17+0)",
+        5,
+        0.0075
+      ]
+    ]
+  },
+  "round0_splits_first_3_levels": [
+    {
+      "node": 0,
+      "depth": 0,
+      "feature": 2101,
+      "name": "P(A42,B42+1)",
+      "threshold": -0.3720546364784241,
+      "samples": 552,
+      "class_fractions": [
+        0.5815,
+        0.4185
+      ]
+    },
+    {
+      "node": 1,
+      "depth": 1,
+      "feature": 151,
+      "name": "P(A3,B3+1)",
+      "threshold": -0.19039805978536606,
+      "samples": 87,
+      "class_fractions": [
+        0.1839,
+        0.8161
+      ]
+    },
+    {
+      "node": 2,
+      "depth": 2,
+      "feature": 778,
+      "name": "P(A15,B15-22)",
+      "threshold": 0.0009014882962219417,
+      "samples": 55,
+      "class_fractions": [
+        0.0182,
+        0.9818
+      ]
+    },
+    {
+      "node": 5,
+      "depth": 2,
+      "feature": 709,
+      "name": "P(A14,B14+9)",
+      "threshold": 0.00019239359608036466,
+      "samples": 32,
+      "class_fractions": [
+        0.4688,
+        0.5312
+      ]
+    },
+    {
+      "node": 10,
+      "depth": 1,
+      "feature": 801,
+      "name": "P(A16,B16+1)",
+      "threshold": 0.3762945234775543,
+      "samples": 465,
+      "class_fractions": [
+        0.6559,
+        0.3441
+      ]
+    },
+    {
+      "node": 11,
+      "depth": 2,
+      "feature": 608,
+      "name": "P(A12,B12+8)",
+      "threshold": -0.0004764182376675308,
+      "samples": 381,
+      "class_fractions": [
+        0.748,
+        0.252
+      ]
+    },
+    {
+      "node": 52,
+      "depth": 2,
+      "feature": 2346,
+      "name": "P(A46,B46-4)",
+      "threshold": 0.0271786917001009,
+      "samples": 84,
+      "class_fractions": [
+        0.2381,
+        0.7619
+      ]
+    }
+  ]
+}

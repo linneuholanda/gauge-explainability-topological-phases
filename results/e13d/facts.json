@@ -1,0 +1,59 @@
+{
+ "L": 12,
+ "grid": [
+  81,
+  81
+ ],
+ "map_identities_max_error": {
+  "B: P_d(m,-t) = (-1)^dy P_d^T": 3.9784990400637774e-16,
+  "C': P_d(-m,t) = (-1)^(dx+dy) (delta_d0 - P_d)": 6.661338147750939e-16
+ },
+ "labels": {
+  "-1": 1600,
+  "0": 3255,
+  "1": 1600
+ },
+ "undefined": 106,
+ "sign_task_points": 3200,
+ "features": 1152,
+ "constant": 384,
+ "classes": {
+  "B_invariant_only": {
+   "n": 192,
+   "share_of_nonconstant": 0.25
+  },
+  "Cprime_invariant_only": {
+   "n": 168,
+   "share_of_nonconstant": 0.21875
+  },
+  "both_invariant": {
+   "n": 216,
+   "share_of_nonconstant": 0.28125
+  },
+  "sign_carrying": {
+   "n": 192,
+   "share_of_nonconstant": 0.25
+  }
+ },
+ "rule_vs_empirical_carriers": {
+  "rule_and_empirical": 192,
+  "empirical_not_rule": 0,
+  "rule_not_empirical": 0
+ },
+ "carriers_at_diagonal_(+-1,+-1)": 16,
+ "best_single_feature_sign_agreement": {
+  "sign_carrying": 1.0,
+  "B_only": 0.5,
+  "Cprime_only": 0.5,
+  "both_invariant": 0.5
+ },
+ "best_product_B_only_x_Cprime_only_sign_agreement": 1.0,
+ "products_above_0.9": 144,
+ "products_tested": 1064,
+ "relgap_quantiles_sign_task": [
+  0.01447234129414162,
+  0.03813895062324855,
+  0.12344158842542706
+ ],
+ "seconds": 39.0
+}

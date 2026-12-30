@@ -1,0 +1,17 @@
+{
+ "open_rr": {
+  "reversal_cosine": 0.9876703980772946,
+  "end_sites_1_98_share": 0.3255117285068271,
+  "end_cells_share": 0.3885132588632695
+ },
+ "open_solver": {
+  "reversal_cosine": 0.67300641432485,
+  "end_sites_1_98_share": 0.29683022432125833,
+  "end_cells_share": 0.33460845243747334
+ },
+ "periodic_rr": {
+  "reversal_cosine": 0.9744099739513832,
+  "end_sites_1_98_share": 0.02011677819666695,
+  "end_cells_share": 0.036926723409744545
+ }
+}

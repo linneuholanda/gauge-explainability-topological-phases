@@ -1,0 +1,94 @@
+{
+ "blind_wavenumbers": {
+  "paper": [
+   3,
+   5,
+   7,
+   9,
+   11,
+   13,
+   15,
+   17,
+   23,
+   25
+  ],
+  "original-code": [
+   3,
+   5,
+   7,
+   9,
+   11,
+   13,
+   15,
+   17,
+   23,
+   25
+  ]
+ },
+ "blind_eigenvectors_per_hamiltonian": 38,
+ "visible_accuracy_needed_for_W1_majority": 0.8226,
+ "rules": {
+  "numpy": {
+   "eig_val": 0.6849,
+   "ham_val": 0.7908,
+   "W1_eig_fraction_quartiles": [
+    0.7,
+    0.84,
+    0.89,
+    0.92
+   ],
+   "W1_visible_accuracy": 0.7916,
+   "W0_ham_val": 0.5939,
+   "W1_ham_val": 1.0
+  },
+  "parity": {
+   "eig_val": 0.7759,
+   "ham_val": 1.0,
+   "W1_eig_fraction_quartiles": [
+    0.92,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "W1_visible_accuracy": 0.9658,
+   "W0_ham_val": 1.0,
+   "W1_ham_val": 1.0
+  },
+  "random": {
+   "eig_val": 0.5719,
+   "ham_val": 0.4867,
+   "W1_eig_fraction_quartiles": [
+    0.7,
+    0.74,
+    0.77,
+    0.81
+   ],
+   "W1_visible_accuracy": 0.6322,
+   "W0_ham_val": 0.0032,
+   "W1_ham_val": 1.0
+  }
+ },
+ "options": {
+  "model": "ssh1",
+  "n_cells": 50,
+  "boundary": "periodic",
+  "driver": "numpy",
+  "grid_points": 81,
+  "t_min": -2.0,
+  "t_max": 2.0,
+  "dtype": "float64",
+  "disorder": 0.0,
+  "disorder_pattern": "fixed",
+  "disorder_seed": 0,
+  "disorder_roll": 0,
+  "data_dir": "data",
+  "only": null,
+  "cell": 0,
+  "train": 600,
+  "val": 1200,
+  "closed_form_points": 300,
+  "phase_points": 300,
+  "seed": 0,
+  "results": "results/t3"
+ }
+}

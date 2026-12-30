@@ -1,0 +1,137 @@
+{
+ "D1": {
+  "gapped": 6400,
+  "pool": 5392,
+  "test": 1008,
+  "rays_pool": 1614,
+  "rays_test": 344,
+  "test_relgap_max": 0.09677419354838718,
+  "pool_relgap_min": 0.09803921568627433,
+  "distinct_inputs": 3916,
+  "winding_sum_exact": 1.0,
+  "trim_rule_exact": 1.0,
+  "max_abs_im_at_trim": 4.89858719658943e-15,
+  "trim_substitutes": {
+   "q0_q23": {
+    "pool": 1.0,
+    "test": 0.9821428571428571
+   },
+   "q0_q24": {
+    "pool": 1.0,
+    "test": 1.0
+   },
+   "q0_q25": {
+    "pool": 1.0,
+    "test": 1.0
+   },
+   "q1_q23": {
+    "pool": 1.0,
+    "test": 0.9821428571428571
+   },
+   "q1_q24": {
+    "pool": 1.0,
+    "test": 1.0
+   },
+   "q1_q25": {
+    "pool": 1.0,
+    "test": 1.0
+   },
+   "q2_q23": {
+    "pool": 1.0,
+    "test": 0.9642857142857143
+   },
+   "q2_q24": {
+    "pool": 1.0,
+    "test": 0.9821428571428571
+   },
+   "q2_q25": {
+    "pool": 1.0,
+    "test": 0.9821428571428571
+   }
+  },
+  "flip_pi": {
+   "T_differs_from_W": 1.0,
+   "winding_sum_of_flipped_equals_W": 0.0,
+   "winding_sum_of_flipped_equals_T": 0.74375
+  },
+  "twist": {
+   "winding_sum_equals_1_minus_W": 1.0,
+   "T_unchanged": 1.0,
+   "max_abs_change_at_trim": 6.888638245203864e-16
+  }
+ },
+ "D2": {
+  "n": 30000,
+  "W_counts": {
+   "-2": 6000,
+   "-1": 6000,
+   "0": 6000,
+   "1": 6000,
+   "2": 6000
+  },
+  "relgap_min": 0.02000767031772198,
+  "relgap_median": 0.09242978657389454,
+  "winding_sum_equals_root_count": 1.0,
+  "trim_rule_agreement_on_W01": 0.5140833333333333,
+  "twist_winding_sum_equals_W_plus_s": 0.9997333333333334,
+  "trim_conflict_fraction_on_W01": 0.48591666666666666,
+  "extrapolation_J3_absW3_available": 243
+ },
+ "ideal_rule_attributions": {
+  "D1_f_T_pool": {
+   "share_trim": 1.0,
+   "share_trim_nbhd": 1.0,
+   "spearman_density_median": 0.2671812302794895,
+   "spearman_density_q25_q75": [
+    0.006930088470767143,
+    0.2816419906530532
+   ]
+  },
+  "D1_f_T_test": {
+   "share_trim": 1.0,
+   "share_trim_nbhd": 1.0,
+   "spearman_density_median": 0.2960493263555393,
+   "spearman_density_q25_q75": [
+    0.00693042132004909,
+    0.31052171060244144
+   ]
+  },
+  "D1_f_W_pool": {
+   "share_trim": 0.30933616996279906,
+   "share_trim_nbhd": 0.649872642315389,
+   "spearman_density_median": 0.14037830888261094,
+   "spearman_density_q25_q75": [
+    -0.07394583685907277,
+    0.41340104488931295
+   ]
+  },
+  "D1_f_W_test": {
+   "share_trim": 0.35090463802931365,
+   "share_trim_nbhd": 0.751750370988368,
+   "spearman_density_median": 0.2824052756346337,
+   "spearman_density_q25_q75": [
+    -0.22418151543160628,
+    0.4961423777863232
+   ]
+  },
+  "D2_f_T": {
+   "share_trim": 1.0,
+   "share_trim_nbhd": 1.0,
+   "spearman_density_median": -0.004737576349106213,
+   "spearman_density_q25_q75": [
+    -0.10210537683745328,
+    0.10871677069777316
+   ]
+  },
+  "D2_f_W": {
+   "share_trim": 0.03742315774839153,
+   "share_trim_nbhd": 0.19527097848189987,
+   "spearman_density_median": 0.37792132632312747,
+   "spearman_density_q25_q75": [
+    0.2895157331430365,
+    0.4665873700089984
+   ]
+  },
+  "D2_f_W_finite_difference_gradient_max": 6.661338147750939e-10
+ }
+}

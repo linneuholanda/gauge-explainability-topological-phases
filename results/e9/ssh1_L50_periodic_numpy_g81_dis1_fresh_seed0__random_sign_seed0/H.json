@@ -1,0 +1,175 @@
+{
+  "rounds": 100,
+  "mean": {
+    "val": 0.8605,
+    "test": 0.6865,
+    "val_flat_band": 0.5977,
+    "val_not_flat": 0.8605
+  },
+  "std": {
+    "val": 0.0079,
+    "test": 0.0145,
+    "val_flat_band": 0.4904,
+    "val_not_flat": 0.0079
+  },
+  "rounds_with_flat_band_in_val": 87,
+  "signature": {
+    "share_t1": 0.4868,
+    "share_t2": 0.5132,
+    "max_cell_share": 0.0342,
+    "argmax_cell": 37,
+    "uniform_cell_share": 0.02
+  },
+  "trees": {
+    "leaves_mean": 23.9,
+    "depth_mean": 10.3,
+    "top_features_first_3_levels": [
+      [
+        5,
+        "t2_2",
+        14,
+        0.0223
+      ],
+      [
+        27,
+        "t2_13",
+        14,
+        0.0223
+      ],
+      [
+        25,
+        "t2_12",
+        12,
+        0.0191
+      ],
+      [
+        0,
+        "t1_0",
+        12,
+        0.0191
+      ],
+      [
+        97,
+        "t2_48",
+        12,
+        0.0191
+      ],
+      [
+        68,
+        "t1_34",
+        12,
+        0.0191
+      ],
+      [
+        58,
+        "t1_29",
+        12,
+        0.0191
+      ],
+      [
+        46,
+        "t1_23",
+        12,
+        0.0191
+      ],
+      [
+        14,
+        "t1_7",
+        11,
+        0.0175
+      ],
+      [
+        86,
+        "t1_43",
+        11,
+        0.0175
+      ]
+    ]
+  },
+  "round0_splits_first_3_levels": [
+    {
+      "node": 0,
+      "depth": 0,
+      "feature": 37,
+      "name": "t2_18",
+      "threshold": -1.2780641913414001,
+      "samples": 554,
+      "class_fractions": [
+        0.556,
+        0.444
+      ]
+    },
+    {
+      "node": 1,
+      "depth": 1,
+      "feature": 56,
+      "name": "t1_28",
+      "threshold": -1.4942354559898376,
+      "samples": 90,
+      "class_fractions": [
+        0.1333,
+        0.8667
+      ]
+    },
+    {
+      "node": 2,
+      "depth": 2,
+      "feature": 87,
+      "name": "t2_43",
+      "threshold": -1.9770944714546204,
+      "samples": 10,
+      "class_fractions": [
+        0.8,
+        0.2
+      ]
+    },
+    {
+      "node": 5,
+      "depth": 2,
+      "feature": 4,
+      "name": "t1_2",
+      "threshold": 1.551370918750763,
+      "samples": 80,
+      "class_fractions": [
+        0.05,
+        0.95
+      ]
+    },
+    {
+      "node": 10,
+      "depth": 1,
+      "feature": 79,
+      "name": "t2_39",
+      "threshold": 0.9166179597377777,
+      "samples": 464,
+      "class_fractions": [
+        0.6379,
+        0.3621
+      ]
+    },
+    {
+      "node": 11,
+      "depth": 2,
+      "feature": 48,
+      "name": "t1_24",
+      "threshold": -0.9694986343383789,
+      "samples": 323,
+      "class_fractions": [
+        0.7957,
+        0.2043
+      ]
+    },
+    {
+      "node": 42,
+      "depth": 2,
+      "feature": 84,
+      "name": "t1_42",
+      "threshold": -1.3333873748779297,
+      "samples": 141,
+      "class_fractions": [
+        0.2766,
+        0.7234
+      ]
+    }
+  ]
+}

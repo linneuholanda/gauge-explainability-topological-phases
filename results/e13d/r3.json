@@ -1,0 +1,123 @@
+{
+ "round": 3,
+ "sizes": {
+  "train": 272,
+  "val": 2448,
+  "test": 480
+ },
+ "acc": {
+  "carriers/tree": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "carriers/forest": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "carriers/1nn": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "blind_union/tree": {
+   "val": 0.735702614379085,
+   "test": 0.60625
+  },
+  "blind_union/forest": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "blind_union/1nn": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "B_invariant/tree": {
+   "val": 0.5,
+   "test": 0.5
+  },
+  "B_invariant/forest": {
+   "val": 0.5,
+   "test": 0.5
+  },
+  "B_invariant/1nn": {
+   "val": 0.49550653594771243,
+   "test": 0.5
+  },
+  "Cprime_invariant/tree": {
+   "val": 0.5,
+   "test": 0.5
+  },
+  "Cprime_invariant/forest": {
+   "val": 0.5,
+   "test": 0.5
+  },
+  "Cprime_invariant/1nn": {
+   "val": 0.5040849673202614,
+   "test": 0.49166666666666664
+  },
+  "all/tree": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "all/forest": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "all/1nn": {
+   "val": 1.0,
+   "test": 1.0
+  },
+  "threeclass_all/tree": {
+   "val": 0.9833570123807591,
+   "test": 0.9126016260162602
+  },
+  "threeclass_all/forest": {
+   "val": 0.9989851836817536,
+   "test": 0.9623983739837398
+  }
+ },
+ "attr": {
+  "tree/impurity": {
+   "carriers": 1.0,
+   "B_only": 0.0,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.0,
+   "diagonal_(+-1,+-1)": 0.0
+  },
+  "tree/treeshap": {
+   "carriers": 1.0,
+   "B_only": 0.0,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.0,
+   "diagonal_(+-1,+-1)": 0.0
+  },
+  "forest/impurity": {
+   "carriers": 1.0,
+   "B_only": 0.0,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.0,
+   "diagonal_(+-1,+-1)": 0.36
+  },
+  "forest/treeshap": {
+   "carriers": 1.0,
+   "B_only": 0.0,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.0,
+   "diagonal_(+-1,+-1)": 0.3543922852408037
+  },
+  "threeclass_tree/impurity": {
+   "carriers": 0.9358769831378357,
+   "B_only": 0.0,
+   "Cprime_only": 0.0,
+   "both_invariant": 0.06412301686216436,
+   "diagonal_(+-1,+-1)": 0.9358769831378357
+  },
+  "threeclass_forest/impurity": {
+   "carriers": 0.8578936206419672,
+   "B_only": 0.0030911274797738213,
+   "Cprime_only": 0.0017390664671968355,
+   "both_invariant": 0.13727618541106212,
+   "diagonal_(+-1,+-1)": 0.3839459020337975
+  }
+ },
+ "seconds": 2.1
+}

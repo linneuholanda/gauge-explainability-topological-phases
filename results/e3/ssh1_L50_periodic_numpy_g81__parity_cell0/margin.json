@@ -1,0 +1,32 @@
+{
+  "X": {
+    "rounds": 20,
+    "mean": {
+      "eig_val": 0.9626,
+      "eig_test": 0.7453,
+      "ham_val": 0.9835,
+      "ham_test": 0.9923
+    },
+    "std": {
+      "eig_val": 0.0012,
+      "eig_test": 0.0304,
+      "ham_val": 0.0,
+      "ham_test": 0.0163
+    }
+  },
+  "n_errors": 13816,
+  "error_rate_k_not_0_pi": 0.0015,
+  "mean_error_margin_percentile": 0.5722,
+  "mean_error_margin_percentile_round_std": 0.1704,
+  "margin_quartiles": [
+    0.0371,
+    0.1506,
+    0.4127
+  ],
+  "error_rate_by_margin_quartile": [
+    0.0016,
+    0.0018,
+    0.0009,
+    0.0018
+  ]
+}

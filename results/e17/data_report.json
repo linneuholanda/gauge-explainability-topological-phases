@@ -1,0 +1,95 @@
+{
+ "G1": {
+  "families": [
+   "sbm2",
+   "er"
+  ],
+  "graphs": 2000,
+  "rows": 188000,
+  "distinct_spectra": 2000,
+  "map_sign_fail": {
+   "sbm2": 0,
+   "er": 0
+  },
+  "map_basis_fail": {
+   "sbm2": 0,
+   "er": 0
+  },
+  "simple_spaces": {
+   "sbm2": 8000,
+   "er": 8000
+  },
+  "anchor_fallback_samples": {
+   "sbm2": 0,
+   "er": 0
+  },
+  "redrawn_empty_cut": {
+   "sbm2": 0,
+   "er": 0
+  },
+  "excluded_frac": 0.001712765957446849,
+  "seconds": 20.4
+ },
+ "G2": {
+  "families": [
+   "circ",
+   "torus"
+  ],
+  "graphs": 2000,
+  "rows": 188000,
+  "distinct_spectra": 689,
+  "map_sign_fail": {
+   "circ": 125,
+   "torus": 82
+  },
+  "map_basis_fail": {
+   "circ": 3581,
+   "torus": 2970
+  },
+  "simple_spaces": {
+   "circ": 125,
+   "torus": 82
+  },
+  "anchor_fallback_samples": {
+   "circ": 0,
+   "torus": 0
+  },
+  "redrawn_empty_cut": {
+   "circ": 1,
+   "torus": 3
+  },
+  "excluded_frac": 0.010223404255319202,
+  "seconds": 7.7
+ },
+ "G2p": {
+  "families": [
+   "circ_p",
+   "torus_p"
+  ],
+  "graphs": 2000,
+  "rows": 188000,
+  "distinct_spectra": 1924,
+  "map_sign_fail": {
+   "circ_p": 1483,
+   "torus_p": 1367
+  },
+  "map_basis_fail": {
+   "circ_p": 57,
+   "torus_p": 133
+  },
+  "simple_spaces": {
+   "circ_p": 7821,
+   "torus_p": 7413
+  },
+  "anchor_fallback_samples": {
+   "circ_p": 160,
+   "torus_p": 289
+  },
+  "redrawn_empty_cut": {
+   "circ_p": 0,
+   "torus_p": 0
+  },
+  "excluded_frac": 0.0012978723404255543,
+  "seconds": 18.7
+ }
+}

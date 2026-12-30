@@ -1,0 +1,16 @@
+{
+  "pr_quartiles": [
+    0.0294,
+    0.0382,
+    0.0509
+  ],
+  "pr_median_all": 0.0383,
+  "val_eig_by_pr_quartile": [
+    0.5162,
+    0.5158,
+    0.5167,
+    0.517
+  ],
+  "spearman_pr_vs_correct": 0.0007,
+  "rounds": 10
+}
